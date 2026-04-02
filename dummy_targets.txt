@@ -1,0 +1,5 @@
+shop.example.com
+assets.test-example.net
+cdn.static-demo.org
+http://localhost:8080/
+http://localhost:8080/vulnerable
